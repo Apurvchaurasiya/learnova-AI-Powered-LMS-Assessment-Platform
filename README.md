@@ -15,6 +15,10 @@ Retrieval-Augmented Generation ensures that AI-generated questions are anchored 
 
 ---
 
+## Live Application
+
+[Launch Learnova](https://learnova-ai-powered-lms-assessment.vercel.app/)
+
 ## Table of Contents
 
 - [Project Overview](#project-overview)
