@@ -57,29 +57,22 @@ Learnova addresses this workflow bottleneck while preserving academic rigor:
 ## Demo
 ## Demo
 
+## Demo
+
 ### Application Walkthrough
 
-[Watch Learnova Demo](docs/demo/learnova-demo.mp4)
+[![Watch Learnova Demo](public/screenshots/landing-page.png)](docs/demo/learnova-demo.mp4 "Click to open Learnova Demo Video")
 
-This video demonstrates the complete workflow:
+▶️ **[Watch Learnova Demo (MP4)](docs/demo/learnova-demo.mp4)**
+
+This walkthrough demonstrates the complete end-to-end workflow:
 
 - Instructor course creation
-- PDF/DOCX upload and document indexing
+- PDF/DOCX upload and pgvector document indexing
 - RAG-based AI question generation
-- Source evidence review and quiz publishing
+- Source evidence review, question approval, and quiz publishing
 - Student enrollment and timed quiz attempt
-- Results and progress tracking
-
----
-
-
-> **Demo Video Status**: Reserved for the walkthrough video (YouTube Unlisted or GitHub-hosted video). Replace the placeholder URL below with the actual demo link once uploaded.
-
-<!-- Replace <DEMO_VIDEO_URL> with your YouTube Unlisted or GitHub-hosted video URL -->
-[![Watch the Learnova Demo](public/screenshots/landing-page.png)](#demo "Demo video link placeholder — replace with actual YouTube Unlisted or GitHub video URL")
-
-- **Walkthrough URL**: `<DEMO_VIDEO_URL_PENDING>`
-- **Covers**: Instructor course creation → PDF/DOCX upload & pgvector indexing → RAG MCQ generation & evidence review → Quiz publishing → Student enrollment, timed attempt & server-calculated results.
+- Server-calculated results and progress tracking
 
 ---
 
